@@ -67,3 +67,6 @@ Também foram identificados controles positivos:
 ## Conclusão
 
 A Botium Toys possui alguns controles de segurança implementados, porém apresenta pontos críticos que precisam ser melhorados. A adoção de práticas alinhadas ao NIST Cybersecurity Framework, melhoria no gerenciamento de acessos, proteção de dados e implementação de planos de continuidade são recomendações importantes para reduzir os riscos identificados.
+
+Auditoria feita por mim
+Guilherme Miguel 
