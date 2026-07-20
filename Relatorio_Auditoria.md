@@ -68,5 +68,8 @@ Também foram identificados controles positivos:
 
 A Botium Toys possui alguns controles de segurança implementados, porém apresenta pontos críticos que precisam ser melhorados. A adoção de práticas alinhadas ao NIST Cybersecurity Framework, melhoria no gerenciamento de acessos, proteção de dados e implementação de planos de continuidade são recomendações importantes para reduzir os riscos identificados.
 
-Auditoria feita por mim
-Guilherme Miguel 
+## Sobre este projeto
+
+Este projeto apresenta uma análise independente de auditoria de segurança desenvolvida por mim, baseada no estudo de caso Botium Toys apresentado no Google Cybersecurity Certificate.
+
+Toda a documentação, avaliação de riscos, identificação de vulnerabilidades e recomendações de segurança foram analisadas, organizadas e desenvolvidas por mim para fins de aprendizado e construção de portfólio na área de cibersegurança.
